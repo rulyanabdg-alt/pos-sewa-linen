@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "dashboard": "Dasbor",
+    "inventory": "Inventaris",
+    "transactions": "Transaksi",
+    "delivery": "Pengiriman",
+    "invoice": "Proforma Invoice",
+    "reports": "Laporan",
+    "settings": "Pengaturan",
+    "users": "Manajemen Pengguna"
+  },
+  "auth": {
+    "login": "Masuk",
+    "logout": "Keluar",
+    "username": "Nama pengguna",
+    "password": "Kata sandi",
+    "invalid": "Nama pengguna atau kata sandi salah"
+  },
+  "common": {
+    "save": "Simpan",
+    "saved": "Tersimpan",
+    "cancel": "Batal",
+    "apply": "Terapkan",
+    "remove": "Hapus",
+    "delete": "Hapus",
+    "edit": "Ubah",
+    "error": "Terjadi kesalahan",
+    "confirmDelete": "Anda yakin ingin menghapus?"
+  },
+  "dashboard": {
+    "quickLinks": "Tautan cepat"
+  },
+  "inventory": {
+    "addItem": "Tambah Barang",
+    "editItem": "Ubah Barang",
+    "items": "Daftar Barang",
+    "name": "Nama",
+    "description": "Deskripsi",
+    "price": "Harga",
+    "stock": "Stok"
+  },
+  "transactions": {
+    "items": "Barang Tersedia",
+    "cart": "Keranjang",
+    "empty": "Keranjang kosong",
+    "subtotal": "Subtotal",
+    "vat": "PPN ({{percent}}%)",
+    "total": "Total",
+    "create": "Buat Transaksi",
+    "created": "Transaksi berhasil dibuat",
+    "createdId": "Transaksi #{{id}} dibuat"
+  },
+  "delivery": {
+    "add": "Tambah Pengiriman",
+    "list": "Daftar Pengiriman",
+    "transactionId": "ID Transaksi",
+    "address": "Alamat"
+  },
+  "invoice": {
+    "select": "Pilih Transaksi",
+    "selectPlaceholder": "Pilih transaksi",
+    "preview": "Pratinjau",
+    "download": "Unduh PDF"
+  },
+  "reports": {
+    "from": "Dari",
+    "to": "Sampai",
+    "exportCsv": "Ekspor CSV",
+    "exportPdf": "Ekspor PDF"
+  },
+  "settings": {
+    "vat": "Persentase PPN",
+    "deliveryFee": "Biaya Pengiriman",
+    "defaultLanguage": "Bahasa Default",
+    "invoiceTemplate": "Template Invoice (HTML)",
+    "templatePreview": "Pratinjau Template",
+    "langNote": "Bahasa default digunakan jika belum ada pilihan sebelumnya"
+  },
+  "users": {
+    "add": "Tambah Pengguna",
+    "edit": "Ubah Pengguna",
+    "list": "Daftar Pengguna",
+    "role": "Peran",
+    "leaveBlank": "Kosongkan jika tidak mengubah kata sandi"
+  }
+}

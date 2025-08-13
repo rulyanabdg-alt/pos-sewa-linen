@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "inventory": "Inventory",
+    "transactions": "Transactions",
+    "delivery": "Delivery",
+    "invoice": "Proforma Invoice",
+    "reports": "Reports",
+    "settings": "Settings",
+    "users": "User Management"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "username": "Username",
+    "password": "Password",
+    "invalid": "Invalid username or password"
+  },
+  "common": {
+    "save": "Save",
+    "saved": "Saved",
+    "cancel": "Cancel",
+    "apply": "Apply",
+    "remove": "Remove",
+    "delete": "Delete",
+    "edit": "Edit",
+    "error": "An error occurred",
+    "confirmDelete": "Are you sure you want to delete?"
+  },
+  "dashboard": {
+    "quickLinks": "Quick links"
+  },
+  "inventory": {
+    "addItem": "Add Item",
+    "editItem": "Edit Item",
+    "items": "Items",
+    "name": "Name",
+    "description": "Description",
+    "price": "Price",
+    "stock": "Stock"
+  },
+  "transactions": {
+    "items": "Available Items",
+    "cart": "Cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "vat": "VAT ({{percent}}%)",
+    "total": "Total",
+    "create": "Create Transaction",
+    "created": "Transaction created",
+    "createdId": "Created transaction #{{id}}"
+  },
+  "delivery": {
+    "add": "Add Delivery",
+    "list": "Deliveries",
+    "transactionId": "Transaction ID",
+    "address": "Address"
+  },
+  "invoice": {
+    "select": "Select Transaction",
+    "selectPlaceholder": "Choose a transaction",
+    "preview": "Preview",
+    "download": "Download PDF"
+  },
+  "reports": {
+    "from": "From",
+    "to": "To",
+    "exportCsv": "Export CSV",
+    "exportPdf": "Export PDF"
+  },
+  "settings": {
+    "vat": "VAT Percentage",
+    "deliveryFee": "Delivery Fee",
+    "defaultLanguage": "Default Language",
+    "invoiceTemplate": "Invoice Template (HTML)",
+    "templatePreview": "Template Preview",
+    "langNote": "Default language is used if no previous selection is stored"
+  },
+  "users": {
+    "add": "Add User",
+    "edit": "Edit User",
+    "list": "Users",
+    "role": "Role",
+    "leaveBlank": "Leave blank to keep current password"
+  }
+}
