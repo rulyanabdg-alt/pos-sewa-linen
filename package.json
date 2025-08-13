@@ -1,0 +1,16 @@
+{
+  "name": "pos-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Multi-language POS application (server + client)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "postinstall": "npm run install:all",
+    "start": "concurrently \"npm --prefix server run start\" \"npm --prefix client run dev\"",
+    "server": "npm --prefix server run start",
+    "client": "npm --prefix client run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
